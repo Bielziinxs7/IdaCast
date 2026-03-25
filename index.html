@@ -1,0 +1,52 @@
+<html lang="pt-BR">
+
+<head>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Chakra+Petch:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&display=swap"
+        rel="stylesheet">
+    <title>IdaCast</title>
+</head>
+
+<body>
+    <header>IdaCast</header>
+    <a href="https://www.youtube.com/@IdaCast" target="_blank">
+    <img src="https://yt3.googleusercontent.com/nNfPizGDhr9eKpRGqa85-kQsmyNA-_Oxk3SWx68Kcj-lWaU8BlmTvhvwQh8Wntw-7bmMBb4B=s160-c-k-c0x00ffffff-no-rj" alt="Logo IdaCast" width="120">
+    </a>
+    <section class="chamada">
+        <div class="chamada-texto">
+            <h1> IdaCast</h1>
+            <p>É só um bate-papo</p>
+        </div>
+
+        <div>
+        <iframe id="videoPrincipal" width="560" height="315" src="https://www.youtube.com/embed/A7R8697RxW0" allowfullscreen></iframe>
+        </div>
+    </section>
+
+    <section class="categoria">
+        <h2>Outras Episódios</h2>
+        <div class="categoria-videos">
+            <img src="https://img.youtube.com/vi/khJ5wLX20is/maxresdefault.jpg"
+            onclick="trocarVideo('khJ5wLX20is')">
+            <img src="https://img.youtube.com/vi/k-xYx34V008/maxresdefault.jpg" 
+            onclick ="trocarVideo('k-xYx34V008')">
+            <img src="https://img.youtube.com/vi/47vhyvFWLHA/maxresdefault.jpg"
+            onclick ="trocarVideo('47vhyvFWLHA')">
+            <img src="https://img.youtube.com/vi/sxXmWK6MW14/maxresdefault.jpg" 
+            onclick ="trocarVideo('sxXmWK6MW14')">
+            <img src="https://img.youtube.com/vi/A7R8697RxW0/maxresdefault.jpg"
+            onclick ="trocarVideo('A7R8697RxW0')">
+        </div>
+    </section>
+<script>
+function trocarVideo(id) {
+    let video = document.getElementById("videoPrincipal");
+    video.src = "https://www.youtube.com/embed/" + id + "?autoplay=1";
+}
+</script>
+</body>
+
+</html>
